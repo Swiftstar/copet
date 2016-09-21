@@ -14,9 +14,12 @@ public class start : MonoBehaviour {
 	void Update () {
 	
 	}
-    void OnGUI()
+
+    public void OnClick_FunnyGame()
     {
-        SceneManager.LoadScene("level", LoadSceneMode.Single);
+        //SceneManager.LoadScene( "level" );
+        SceneManager.LoadScene( "FunnyGame" );
     }
+
 }
 

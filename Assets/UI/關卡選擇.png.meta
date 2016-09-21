@@ -11,7 +11,7 @@ TextureImporter:
   serializedVersion: 2
   mipmaps:
     mipMapMode: 0
-    enableMipMap: 1
+    enableMipMap: 0
     linearTexture: 0
     correctGamma: 0
     fadeOut: 0
@@ -50,11 +50,14 @@ TextureImporter:
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spritePixelsToUnits: 100
   alphaIsTransparency: 1
+  spriteTessellationDetail: -1
   textureType: 8
   buildTargetSettings: []
   spriteSheet:
+    serializedVersion: 2
     sprites:
-    - name: "\u95DC\u5361\u9078\u64C7_0"
+    - serializedVersion: 2
+      name: "\u95DC\u5361\u9078\u64C7_0"
       rect:
         serializedVersion: 2
         x: 259
@@ -64,39 +67,8 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -221.5, y: 62}
-        - {x: -257.5, y: 54}
-        - {x: -257.5, y: -71}
-        - {x: -144.5, y: -71}
-        - {x: -144.5, y: 58}
-        - {x: -151.5, y: 62}
-      - - {x: -105.5, y: 67}
-        - {x: -138.5, y: 44}
-        - {x: -138.5, y: -35}
-        - {x: -115.5, y: -71}
-        - {x: -52.5, y: -71}
-        - {x: -20.5, y: -60}
-        - {x: -6.5, y: -43}
-        - {x: -6.5, y: 25}
-        - {x: -47.5, y: 67}
-      - - {x: 135.5, y: 60}
-        - {x: 120.5, y: 32}
-        - {x: 120.5, y: -58}
-        - {x: 122.5, y: -61}
-        - {x: 140.5, y: -71}
-        - {x: 224.5, y: -71}
-        - {x: 256.5, y: -61}
-        - {x: 256.5, y: 36}
-        - {x: 246.5, y: 60}
-      - - {x: 27.5, y: 61}
-        - {x: 0.5, y: 56}
-        - {x: -7.5, y: 23}
-        - {x: -7.5, y: -63}
-        - {x: 40.5, y: -71}
-        - {x: 129.5, y: -71}
-        - {x: 129.5, y: 37}
-        - {x: 113.5, y: 61}
+      outline: []
+      tessellationDetail: -1
     outline: []
   spritePackingTag: 
   userData: 

@@ -17,7 +17,7 @@ TextureImporter:
   serializedVersion: 2
   mipmaps:
     mipMapMode: 0
-    enableMipMap: 1
+    enableMipMap: 0
     linearTexture: 0
     correctGamma: 0
     fadeOut: 0
@@ -56,11 +56,14 @@ TextureImporter:
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spritePixelsToUnits: 100
   alphaIsTransparency: 1
+  spriteTessellationDetail: -1
   textureType: 8
   buildTargetSettings: []
   spriteSheet:
+    serializedVersion: 2
     sprites:
-    - name: "\u4E0B\u4E00\u95DC_0"
+    - serializedVersion: 2
+      name: "\u4E0B\u4E00\u95DC_0"
       rect:
         serializedVersion: 2
         x: 310
@@ -70,16 +73,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: 31.5, y: 21.5}
-        - {x: -30.5, y: 21.5}
-        - {x: -36.5, y: 17.5}
-        - {x: -36.5, y: -21.5}
-        - {x: 35.5, y: -21.5}
-        - {x: 36.5, y: -20.5}
-        - {x: 36.5, y: 5.5}
-        - {x: 35.5, y: 17.5}
-    - name: "\u4E0B\u4E00\u95DC_1"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "\u4E0B\u4E00\u95DC_1"
       rect:
         serializedVersion: 2
         x: 27
@@ -89,15 +86,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -31, y: 22}
-        - {x: -38, y: 19}
-        - {x: -38, y: -18}
-        - {x: -34, y: -22}
-        - {x: 33, y: -22}
-        - {x: 38, y: -21}
-        - {x: 38, y: 22}
-    - name: "\u4E0B\u4E00\u95DC_2"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "\u4E0B\u4E00\u95DC_2"
       rect:
         serializedVersion: 2
         x: 204
@@ -107,12 +99,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -143, y: 73}
-        - {x: -143, y: -73}
-        - {x: 143, y: -73}
-        - {x: 143, y: 73}
-    - name: "\u4E0B\u4E00\u95DC_3"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "\u4E0B\u4E00\u95DC_3"
       rect:
         serializedVersion: 2
         x: 573
@@ -122,17 +112,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: 31, y: 21.5}
-        - {x: -37, y: 21.5}
-        - {x: -40, y: 16.5}
-        - {x: -40, y: -16.5}
-        - {x: -38, y: -21.5}
-        - {x: 32, y: -21.5}
-        - {x: 38, y: -16.5}
-        - {x: 40, y: -7.5}
-        - {x: 40, y: 11.5}
-    - name: "\u4E0B\u4E00\u95DC_4"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "\u4E0B\u4E00\u95DC_4"
       rect:
         serializedVersion: 2
         x: 308
@@ -142,16 +125,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -36.5, y: 22}
-        - {x: -38.5, y: 21}
-        - {x: -38.5, y: -12}
-        - {x: -33.5, y: -22}
-        - {x: 35.5, y: -22}
-        - {x: 38.5, y: -21}
-        - {x: 38.5, y: 4}
-        - {x: 33.5, y: 22}
-    - name: "\u4E0B\u4E00\u95DC_5"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "\u4E0B\u4E00\u95DC_5"
       rect:
         serializedVersion: 2
         x: 35
@@ -161,14 +138,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: 33.5, y: 21.5}
-        - {x: -37.5, y: 21.5}
-        - {x: -38.5, y: 19.5}
-        - {x: -38.5, y: -21.5}
-        - {x: 38.5, y: -21.5}
-        - {x: 38.5, y: 13.5}
-    - name: "\u4E0B\u4E00\u95DC_6"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "\u4E0B\u4E00\u95DC_6"
       rect:
         serializedVersion: 2
         x: 581
@@ -178,13 +151,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -32.5, y: 22}
-        - {x: -36.5, y: 17}
-        - {x: -36.5, y: -22}
-        - {x: 36.5, y: -22}
-        - {x: 36.5, y: 22}
-    - name: "\u4E0B\u4E00\u95DC_7"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "\u4E0B\u4E00\u95DC_7"
       rect:
         serializedVersion: 2
         x: 6
@@ -194,12 +164,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -143, y: 73}
-        - {x: -143, y: -73}
-        - {x: 143, y: -73}
-        - {x: 143, y: 73}
-    - name: "\u4E0B\u4E00\u95DC_8"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "\u4E0B\u4E00\u95DC_8"
       rect:
         serializedVersion: 2
         x: 309
@@ -209,14 +177,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -38, y: 21}
-        - {x: -38, y: -19}
-        - {x: -36, y: -21}
-        - {x: 38, y: -21}
-        - {x: 38, y: 14}
-        - {x: 34, y: 21}
-    - name: "\u4E0B\u4E00\u95DC_9"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "\u4E0B\u4E00\u95DC_9"
       rect:
         serializedVersion: 2
         x: 401
@@ -226,11 +190,8 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -143, y: 73}
-        - {x: -143, y: -73}
-        - {x: 143, y: -73}
-        - {x: 143, y: 73}
+      outline: []
+      tessellationDetail: -1
     outline: []
   spritePackingTag: 
   userData: 

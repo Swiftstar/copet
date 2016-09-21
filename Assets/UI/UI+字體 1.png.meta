@@ -15,7 +15,7 @@ TextureImporter:
   serializedVersion: 2
   mipmaps:
     mipMapMode: 0
-    enableMipMap: 1
+    enableMipMap: 0
     linearTexture: 0
     correctGamma: 0
     fadeOut: 0
@@ -54,11 +54,14 @@ TextureImporter:
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spritePixelsToUnits: 100
   alphaIsTransparency: 1
+  spriteTessellationDetail: -1
   textureType: 8
   buildTargetSettings: []
   spriteSheet:
+    serializedVersion: 2
     sprites:
-    - name: "UI+\u5B57\u9AD4 1_0"
+    - serializedVersion: 2
+      name: "UI+\u5B57\u9AD4 1_0"
       rect:
         serializedVersion: 2
         x: 286
@@ -68,16 +71,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -51.5, y: 65}
-        - {x: -59.5, y: 48}
-        - {x: -59.5, y: -49}
-        - {x: -37.5, y: -65}
-        - {x: 39.5, y: -65}
-        - {x: 59.5, y: -43}
-        - {x: 59.5, y: 42}
-        - {x: 50.5, y: 65}
-    - name: "UI+\u5B57\u9AD4 1_1"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "UI+\u5B57\u9AD4 1_1"
       rect:
         serializedVersion: 2
         x: 6
@@ -87,17 +84,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: 35.5, y: 66.5}
-        - {x: -32.5, y: 66.5}
-        - {x: -59.5, y: 53.5}
-        - {x: -59.5, y: -43.5}
-        - {x: -40.5, y: -66.5}
-        - {x: 35.5, y: -66.5}
-        - {x: 47.5, y: -63.5}
-        - {x: 59.5, y: -25.5}
-        - {x: 59.5, y: 41.5}
-    - name: "UI+\u5B57\u9AD4 1_2"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "UI+\u5B57\u9AD4 1_2"
       rect:
         serializedVersion: 2
         x: 551
@@ -107,16 +97,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -49.5, y: 68.5}
-        - {x: -59.5, y: 38.5}
-        - {x: -59.5, y: -36.5}
-        - {x: -33.5, y: -68.5}
-        - {x: 35.5, y: -68.5}
-        - {x: 59.5, y: -44.5}
-        - {x: 59.5, y: 48.5}
-        - {x: 47.5, y: 68.5}
-    - name: "UI+\u5B57\u9AD4 1_3"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "UI+\u5B57\u9AD4 1_3"
       rect:
         serializedVersion: 2
         x: 285
@@ -126,29 +110,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -49, y: 69.5}
-        - {x: -60, y: 39.5}
-        - {x: -60, y: -30.5}
-        - {x: -32, y: -69.5}
-        - {x: 34, y: -69.5}
-        - {x: 51, y: -67.5}
-        - {x: 60, y: -30.5}
-        - {x: 60, y: 44.5}
-        - {x: 41, y: 69.5}
-      - - {x: 1, y: -67.5}
-        - {x: 1, y: -69.5}
-        - {x: 8, y: -69.5}
-        - {x: 8, y: -67.5}
-        - {x: 6, y: -65.5}
-        - {x: 3, y: -65.5}
-      - - {x: 15, y: -67.5}
-        - {x: 15, y: -69.5}
-        - {x: 22, y: -69.5}
-        - {x: 22, y: -67.5}
-        - {x: 20, y: -65.5}
-        - {x: 17, y: -65.5}
-    - name: "UI+\u5B57\u9AD4 1_4"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "UI+\u5B57\u9AD4 1_4"
       rect:
         serializedVersion: 2
         x: 14
@@ -158,14 +123,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -59.5, y: 64}
-        - {x: -59.5, y: -33}
-        - {x: -51.5, y: -64}
-        - {x: 43.5, y: -64}
-        - {x: 59.5, y: -35}
-        - {x: 59.5, y: 64}
-    - name: "UI+\u5B57\u9AD4 1_5"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "UI+\u5B57\u9AD4 1_5"
       rect:
         serializedVersion: 2
         x: 558
@@ -175,16 +136,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -34.5, y: 65.5}
-        - {x: -59.5, y: 40.5}
-        - {x: -59.5, y: -15.5}
-        - {x: -42.5, y: -65.5}
-        - {x: 36.5, y: -65.5}
-        - {x: 59.5, y: -26.5}
-        - {x: 59.5, y: 41.5}
-        - {x: 31.5, y: 65.5}
-    - name: "UI+\u5B57\u9AD4 1_6"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "UI+\u5B57\u9AD4 1_6"
       rect:
         serializedVersion: 2
         x: 286
@@ -194,16 +149,10 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -43.5, y: 63}
-        - {x: -59.5, y: 42}
-        - {x: -59.5, y: -35}
-        - {x: -42.5, y: -63}
-        - {x: 53.5, y: -63}
-        - {x: 59.5, y: -31}
-        - {x: 59.5, y: 43}
-        - {x: 42.5, y: 63}
-    - name: "UI+\u5B57\u9AD4 1_7"
+      outline: []
+      tessellationDetail: -1
+    - serializedVersion: 2
+      name: "UI+\u5B57\u9AD4 1_7"
       rect:
         serializedVersion: 2
         x: 498
@@ -213,11 +162,8 @@ TextureImporter:
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
-      outline:
-      - - {x: -57, y: 29}
-        - {x: -57, y: -29}
-        - {x: 57, y: -29}
-        - {x: 57, y: 29}
+      outline: []
+      tessellationDetail: -1
     outline: []
   spritePackingTag: 
   userData: 
