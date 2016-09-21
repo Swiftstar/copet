@@ -1,0 +1,117 @@
+fileFormatVersion: 2
+guid: 6e16d6665dee75841b7b318ae0b6a849
+timeCreated: 1463068986
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: "\u8001\u9F20\u5074\u9762PNG_0"
+    21300002: "\u8001\u9F20\u5074\u9762PNG_1"
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: "\u8001\u9F20\u5074\u9762PNG_0"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 23
+        width: 166
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -66, y: 39}
+        - {x: -73, y: 14}
+        - {x: -65, y: 10}
+        - {x: -72, y: 13}
+        - {x: -74, y: 15}
+        - {x: -83, y: 15}
+        - {x: -83, y: -10}
+        - {x: -74, y: -39}
+        - {x: 76, y: -39}
+        - {x: 83, y: -24}
+        - {x: 83, y: 20}
+        - {x: 64, y: 39}
+      - - {x: -60, y: 19}
+        - {x: -64, y: 15}
+        - {x: -64, y: 11}
+        - {x: -61, y: 8}
+        - {x: -58, y: 8}
+        - {x: -54, y: 12}
+        - {x: -54, y: 16}
+        - {x: -57, y: 19}
+    - name: "\u8001\u9F20\u5074\u9762PNG_1"
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 23
+        width: 165
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -69.5, y: 38.5}
+        - {x: -72.5, y: 19.5}
+        - {x: -70.5, y: 11.5}
+        - {x: -58.5, y: 7.5}
+        - {x: -53.5, y: 12.5}
+        - {x: -41.5, y: -11.5}
+        - {x: -71.5, y: 11.5}
+        - {x: -71.5, y: 13.5}
+        - {x: -72.5, y: 16.5}
+        - {x: -82.5, y: 13.5}
+        - {x: -82.5, y: -16.5}
+        - {x: -67.5, y: -38.5}
+        - {x: 74.5, y: -38.5}
+        - {x: 82.5, y: -9.5}
+        - {x: 82.5, y: 23.5}
+        - {x: 55.5, y: 38.5}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

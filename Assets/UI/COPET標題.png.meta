@@ -1,0 +1,167 @@
+fileFormatVersion: 2
+guid: d1f36d08b76b1864f8c4f73bb34a410b
+timeCreated: 1464521412
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: "COPET\u6A19\u984C_0"
+    21300002: "COPET\u6A19\u984C_1"
+    21300004: "COPET\u6A19\u984C_2"
+    21300006: "COPET\u6A19\u984C_3"
+    21300008: "COPET\u6A19\u984C_4"
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: "COPET\u6A19\u984C_0"
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 361
+        width: 139
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 44.5, y: 2.5}
+        - {x: 35.5, y: 1.5}
+        - {x: 41.5, y: 2.5}
+        - {x: 50.5, y: 2.5}
+        - {x: 69.5, y: 57.5}
+        - {x: 69.5, y: 98.5}
+        - {x: 62.5, y: 106.5}
+        - {x: -33.5, y: 106.5}
+        - {x: -69.5, y: 85.5}
+        - {x: -69.5, y: -83.5}
+        - {x: -60.5, y: -106.5}
+        - {x: 36.5, y: -106.5}
+        - {x: 42.5, y: -105.5}
+        - {x: 69.5, y: -92.5}
+        - {x: 69.5, y: -65.5}
+        - {x: 62.5, y: -28.5}
+    - name: "COPET\u6A19\u984C_1"
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 361
+        width: 148
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 70, y: 80.5}
+        - {x: 29, y: 106.5}
+        - {x: -29, y: 106.5}
+        - {x: -66, y: 76.5}
+        - {x: -74, y: 36.5}
+        - {x: -74, y: -62.5}
+        - {x: -41, y: -106.5}
+        - {x: 30, y: -106.5}
+        - {x: 58, y: -85.5}
+        - {x: 74, y: -52.5}
+        - {x: 74, y: 52.5}
+    - name: "COPET\u6A19\u984C_2"
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 364
+        width: 145
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 55.5, y: 103}
+        - {x: -72.5, y: 103}
+        - {x: -72.5, y: -102}
+        - {x: -71.5, y: -103}
+        - {x: 4.5, y: -103}
+        - {x: 21.5, y: -53}
+        - {x: 72.5, y: -26}
+        - {x: 72.5, y: 74}
+    - name: "COPET\u6A19\u984C_3"
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 364
+        width: 122
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 60, y: 35}
+        - {x: 61, y: 40}
+        - {x: 61, y: 103}
+        - {x: -61, y: 103}
+        - {x: -61, y: -103}
+        - {x: 61, y: -103}
+        - {x: 61, y: -33}
+        - {x: 53, y: 33}
+    - name: "COPET\u6A19\u984C_4"
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 364
+        width: 130
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -65, y: 103}
+        - {x: -65, y: 12}
+        - {x: -61, y: 9}
+        - {x: -40, y: -103}
+        - {x: 38, y: -103}
+        - {x: 65, y: -13}
+        - {x: 65, y: 103}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,203 @@
+fileFormatVersion: 2
+guid: fd880259f800b694899f535ee7e1aba8
+timeCreated: 1464527104
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: "START\u900F\u660E\u5EA6_0"
+    21300002: "START\u900F\u660E\u5EA6_1"
+    21300004: "START\u900F\u660E\u5EA6_2"
+    21300006: "START\u900F\u660E\u5EA6_3"
+    21300008: "START\u900F\u660E\u5EA6_4"
+    21300010: "START\u900F\u660E\u5EA6_5"
+    21300012: "START\u900F\u660E\u5EA6_6"
+    21300014: "START\u900F\u660E\u5EA6_7"
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: "START\u900F\u660E\u5EA6_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 577
+        width: 499
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -249.5, y: 95.5}
+        - {x: -249.5, y: -95.5}
+        - {x: 249.5, y: -95.5}
+        - {x: 249.5, y: 95.5}
+    - name: "START\u900F\u660E\u5EA6_1"
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 577
+        width: 499
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 244.5, y: -73.5}
+        - {x: 241.5, y: -73.5}
+        - {x: 247.5, y: -68.5}
+        - {x: 249.5, y: -63.5}
+        - {x: 249.5, y: 95.5}
+        - {x: -249.5, y: 95.5}
+        - {x: -249.5, y: -95.5}
+        - {x: 249.5, y: -95.5}
+        - {x: 249.5, y: -75.5}
+        - {x: 245.5, y: -74.5}
+    - name: "START\u900F\u660E\u5EA6_2"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 371
+        width: 499
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -249.5, y: 95.5}
+        - {x: -249.5, y: -95.5}
+        - {x: 249.5, y: -95.5}
+        - {x: 249.5, y: 95.5}
+    - name: "START\u900F\u660E\u5EA6_3"
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 372
+        width: 499
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 244.5, y: -70.5}
+        - {x: 242.5, y: -70.5}
+        - {x: 247.5, y: -66.5}
+        - {x: 249.5, y: -61.5}
+        - {x: 249.5, y: 95.5}
+        - {x: -249.5, y: 95.5}
+        - {x: -249.5, y: -95.5}
+        - {x: 249.5, y: -95.5}
+        - {x: 249.5, y: -72.5}
+        - {x: 245.5, y: -71.5}
+    - name: "START\u900F\u660E\u5EA6_4"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 167
+        width: 499
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -249.5, y: 95.5}
+        - {x: -249.5, y: -95.5}
+        - {x: 249.5, y: -95.5}
+        - {x: 249.5, y: 95.5}
+    - name: "START\u900F\u660E\u5EA6_5"
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 167
+        width: 499
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 244.5, y: -68.5}
+        - {x: 241.5, y: -68.5}
+        - {x: 247.5, y: -63.5}
+        - {x: 249.5, y: -58.5}
+        - {x: 249.5, y: 95.5}
+        - {x: -249.5, y: 95.5}
+        - {x: -249.5, y: -95.5}
+        - {x: 249.5, y: -95.5}
+        - {x: 249.5, y: -70.5}
+        - {x: 245.5, y: -69.5}
+    - name: "START\u900F\u660E\u5EA6_6"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 499
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -249.5, y: 74.5}
+        - {x: -249.5, y: -74.5}
+        - {x: 249.5, y: -74.5}
+        - {x: 249.5, y: 74.5}
+    - name: "START\u900F\u660E\u5EA6_7"
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 0
+        width: 499
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -249.5, y: 74.5}
+        - {x: -249.5, y: -74.5}
+        - {x: 249.5, y: -74.5}
+        - {x: 249.5, y: 74.5}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,194 @@
+fileFormatVersion: 2
+guid: 472e3cd4449405243aa0bc031674837c
+timeCreated: 1464513258
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: "\u6B63\u81C9\u653E\u5927_0"
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: "\u6B63\u81C9\u653E\u5927_0"
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 174
+        width: 676
+        height: 531
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 224, y: -234.5}
+        - {x: 227, y: -221.5}
+        - {x: 227, y: -210.5}
+        - {x: 224, y: -203.5}
+        - {x: 215, y: -195.5}
+        - {x: 206, y: -193.5}
+        - {x: 198, y: -184.5}
+        - {x: 199, y: -144.5}
+        - {x: 193, y: -114.5}
+        - {x: 167, y: -65.5}
+        - {x: 151, y: -54.5}
+        - {x: 178, y: -46.5}
+        - {x: 203, y: -30.5}
+        - {x: 228, y: 1.5}
+        - {x: 241, y: 27.5}
+        - {x: 241, y: 79.5}
+        - {x: 284, y: 77.5}
+        - {x: 328, y: 67.5}
+        - {x: 338, y: 69.5}
+        - {x: 338, y: 77.5}
+        - {x: 331, y: 81.5}
+        - {x: 254, y: 96.5}
+        - {x: 227, y: 128.5}
+        - {x: 277, y: 141.5}
+        - {x: 335, y: 138.5}
+        - {x: 338, y: 142.5}
+        - {x: 338, y: 145.5}
+        - {x: 320, y: 156.5}
+        - {x: 262, y: 157.5}
+        - {x: 246, y: 153.5}
+        - {x: 235, y: 151.5}
+        - {x: 204, y: 150.5}
+        - {x: 164, y: 169.5}
+        - {x: 185, y: 190.5}
+        - {x: 184, y: 217.5}
+        - {x: 180, y: 232.5}
+        - {x: 148, y: 258.5}
+        - {x: 122, y: 259.5}
+        - {x: 98, y: 249.5}
+        - {x: 71, y: 251.5}
+        - {x: 44, y: 258.5}
+        - {x: -4, y: 260.5}
+        - {x: -68, y: 251.5}
+        - {x: -103, y: 265.5}
+        - {x: -141, y: 265.5}
+        - {x: -166, y: 250.5}
+        - {x: -175, y: 240.5}
+        - {x: -175, y: 210.5}
+        - {x: -163, y: 204.5}
+        - {x: -162, y: 192.5}
+        - {x: -209, y: 174.5}
+        - {x: -251, y: 154.5}
+        - {x: -281, y: 154.5}
+        - {x: -302, y: 152.5}
+        - {x: -335, y: 145.5}
+        - {x: -338, y: 139.5}
+        - {x: -338, y: 134.5}
+        - {x: -325, y: 134.5}
+        - {x: -305, y: 139.5}
+        - {x: -256, y: 137.5}
+        - {x: -264, y: 114.5}
+        - {x: -291, y: 111.5}
+        - {x: -338, y: 89.5}
+        - {x: -338, y: 78.5}
+        - {x: -290, y: 84.5}
+        - {x: -277, y: 30.5}
+        - {x: -260, y: -13.5}
+        - {x: -243, y: -34.5}
+        - {x: -201, y: -59.5}
+        - {x: -165, y: -72.5}
+        - {x: -184, y: -102.5}
+        - {x: -201, y: -158.5}
+        - {x: -195, y: -195.5}
+        - {x: -186, y: -219.5}
+        - {x: -222, y: -224.5}
+        - {x: -232, y: -228.5}
+        - {x: -231, y: -249.5}
+        - {x: -222, y: -257.5}
+        - {x: -164, y: -263.5}
+        - {x: -128, y: -264.5}
+        - {x: -93, y: -265.5}
+        - {x: 128, y: -265.5}
+        - {x: 159, y: -260.5}
+        - {x: 181, y: -244.5}
+        - {x: 200, y: -246.5}
+      - - {x: 194, y: 161.5}
+        - {x: 194, y: 156.5}
+        - {x: 195, y: 153.5}
+        - {x: 198, y: 152.5}
+        - {x: 204, y: 152.5}
+        - {x: 205, y: 153.5}
+        - {x: 205, y: 157.5}
+        - {x: 201, y: 161.5}
+      - - {x: 293, y: 174.5}
+        - {x: 291, y: 172.5}
+        - {x: 291, y: 167.5}
+        - {x: 293, y: 165.5}
+        - {x: 296, y: 165.5}
+        - {x: 298, y: 167.5}
+        - {x: 298, y: 172.5}
+        - {x: 296, y: 174.5}
+      - - {x: -207, y: 185.5}
+        - {x: -209, y: 181.5}
+        - {x: -209, y: 177.5}
+        - {x: -206, y: 175.5}
+        - {x: -203, y: 175.5}
+        - {x: -198, y: 178.5}
+        - {x: -198, y: 183.5}
+        - {x: -200, y: 185.5}
+      - - {x: 248, y: 184.5}
+        - {x: 247, y: 181.5}
+        - {x: 247, y: 177.5}
+        - {x: 248, y: 176.5}
+        - {x: 255, y: 176.5}
+        - {x: 258, y: 177.5}
+        - {x: 258, y: 182.5}
+        - {x: 256, y: 184.5}
+      - - {x: 181, y: 188.5}
+        - {x: 179, y: 186.5}
+        - {x: 179, y: 184.5}
+        - {x: 181, y: 182.5}
+        - {x: 183, y: 182.5}
+        - {x: 185, y: 184.5}
+        - {x: 185, y: 186.5}
+        - {x: 183, y: 188.5}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
