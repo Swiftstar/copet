@@ -70,7 +70,7 @@ public class ChangeForce : MonoBehaviour {
             }
 
             rigSeed.constraints = RigidbodyConstraints2D.FreezeAll;
-            rigSeed.transform.localPosition = new Vector3( 0, 129.59f, 0 );
+            rigSeed.transform.localPosition = new Vector3( 0, -24.48f, 0 );
             rigSeed.transform.localRotation = Quaternion.identity;
         }
     }

@@ -55,7 +55,7 @@ public class FunnyGamePet : MonoBehaviour
         ani.enabled = false;
         GetComponent<Image>().sprite = CatchSprite;
         rt.sizeDelta = RatCatchSize;
-        rt.anchoredPosition = new Vector2( rt.anchoredPosition.x, -288 );
+        rt.anchoredPosition = new Vector2( rt.anchoredPosition.x, 412.6f );
         CoinNum++;
         Text_CoinNum.text = string.Format( "{0}/10", CoinNum );
         Invoke( "StartMove", 1f );
@@ -78,7 +78,7 @@ public class FunnyGamePet : MonoBehaviour
     public void RestPos()
     {
         Img_Seed.GetComponent<Rigidbody2D>().constraints = RigidbodyConstraints2D.FreezeAll;
-        Img_Seed.transform.localPosition = new Vector3( 0, 129.59f, 0 );
+        Img_Seed.transform.localPosition = new Vector3( 0, -24.48f, 0 );
         Img_Seed.transform.localRotation = Quaternion.identity;
     }
 }
