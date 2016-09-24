@@ -10,6 +10,8 @@ public class ChangeForce : MonoBehaviour {
         Left
     }
 
+    public GameObject Root_Game;
+
     public Slider slider;
 
     Direction dir = Direction.Right;
@@ -17,12 +19,25 @@ public class ChangeForce : MonoBehaviour {
     public Rigidbody2D rigSeed;
     public ConstantForce2D seedPhy;
 
-    float throwTime = -1f;
+    public Text Text_SeedNum;
+    static float throwTime = -1f;
+
+    public Image Img_Success;
+    public Sprite Success;
+    public Sprite Fail;
+
+    static bool isFly = false;
 
 	// Use this for initialization
 	void Start () {
 	
 	}
+
+    public static void RestGame()
+    {
+        throwTime = -1f;
+        isFly = false;
+    }
 	
 	// Update is called once per frame
 	void Update () {
@@ -40,6 +55,20 @@ public class ChangeForce : MonoBehaviour {
 
         if ( throwTime != -1f && Time.time > (throwTime+3f))
         {
+            isFly = false;
+            if ( FunnyGamePet.CoinNum >= 8 )
+            {
+                Img_Success.gameObject.SetActive( true );
+                Img_Success.sprite = Success;
+                Root_Game.SetActive( false );
+            }
+            else if (FunnyGamePet.SeedNum == 0 && FunnyGamePet.CoinNum < 8 )
+            {
+                Img_Success.gameObject.SetActive( true );
+                Img_Success.sprite = Fail;
+                Root_Game.SetActive( false );
+            }
+
             rigSeed.constraints = RigidbodyConstraints2D.FreezeAll;
             rigSeed.transform.localPosition = new Vector3( 0, 129.59f, 0 );
             rigSeed.transform.localRotation = Quaternion.identity;
@@ -48,8 +77,15 @@ public class ChangeForce : MonoBehaviour {
 
     public void OnClick_Throw()
     {
+        if ( isFly )
+            return;
+
+        isFly = true;
         rigSeed.constraints = RigidbodyConstraints2D.None;
         throwTime = Time.time;
+        FunnyGamePet.SeedNum--;
+        FunnyGamePet.SeedNum = Mathf.Max( 0, FunnyGamePet.SeedNum );
+        Text_SeedNum.text = string.Format( "{0}/10", FunnyGamePet.SeedNum );
     }
 
 }

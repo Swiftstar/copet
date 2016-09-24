@@ -5,6 +5,10 @@ using System.Collections;
 public class FunnyGamePet : MonoBehaviour
 {
 
+    RectTransform rt;
+
+    public GameObject Root_Game;
+
     public Image Img_Seed;
     BoxCollider2D phy;
 
@@ -12,13 +16,30 @@ public class FunnyGamePet : MonoBehaviour
 
     public Sprite CatchSprite;
 
+    public Text Text_CoinNum;
 
+
+    Vector2 DefaultRatPos;
+    Vector2 DefaultRatSize;
+    Vector2 RatCatchSize = new Vector2( 170.4f, 271.8f );
+
+    public static int CoinNum = 0;
+    public static int SeedNum = 10;
+
+    public Image Img_Success;
+    public Sprite Success;
+    public Sprite Fail;
 
     // Use this for initialization
     void Start()
     {
+        CoinNum = 0;
+        SeedNum = 10;
         phy = GetComponent<BoxCollider2D>();
         ani = GetComponent<Animator>();
+        rt = transform as RectTransform;
+        DefaultRatPos = rt.anchoredPosition;
+        DefaultRatSize = new Vector2( rt.sizeDelta.x, rt.sizeDelta.y );
     }
 
     // Update is called once per frame
@@ -33,12 +54,25 @@ public class FunnyGamePet : MonoBehaviour
         RestPos();
         ani.enabled = false;
         GetComponent<Image>().sprite = CatchSprite;
+        rt.sizeDelta = RatCatchSize;
+        rt.anchoredPosition = new Vector2( rt.anchoredPosition.x, -288 );
+        CoinNum++;
+        Text_CoinNum.text = string.Format( "{0}/10", CoinNum );
         Invoke( "StartMove", 1f );
     }
 
     void StartMove()
     {
+        if ( CoinNum >= 8 && SeedNum == 0 )
+        {
+            Img_Success.gameObject.SetActive( true );
+            Img_Success.sprite = Success;
+            Root_Game.SetActive( false );
+        }
+
         ani.enabled = true;
+        rt.sizeDelta = DefaultRatSize;
+        rt.anchoredPosition = DefaultRatPos;
     }
 
     public void RestPos()
