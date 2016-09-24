@@ -56,7 +56,7 @@ public class ChangeForce : MonoBehaviour {
         if ( throwTime != -1f && Time.time > (throwTime+3f))
         {
             isFly = false;
-            if ( FunnyGamePet.CoinNum >= 8 )
+            if ( FunnyGamePet.CoinNum >= 8 && FunnyGamePet.SeedNum == 0 )
             {
                 Img_Success.gameObject.SetActive( true );
                 Img_Success.sprite = Success;
