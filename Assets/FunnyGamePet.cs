@@ -63,11 +63,12 @@ public class FunnyGamePet : MonoBehaviour
 
     void StartMove()
     {
-        if ( CoinNum >= 8 && SeedNum == 0 )
+        if ( CoinNum >= 8 && SeedNum == 0 && !RestGame.isSuccess )
         {
             Img_Success.gameObject.SetActive( true );
             Img_Success.sprite = Success;
             Root_Game.SetActive( false );
+            RestGame.isSuccess = true;
         }
 
         ani.enabled = true;

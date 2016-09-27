@@ -27,13 +27,16 @@ public class ChangeForce : MonoBehaviour {
     public Sprite Fail;
 
     static bool isFly = false;
+    public static bool isBonusShow = false;
+
+    public static float bonusTime = 10f;
 
 	// Use this for initialization
 	void Start () {
 	
 	}
 
-    public static void RestGame()
+    public static void ResetGame()
     {
         throwTime = -1f;
         isFly = false;
@@ -56,17 +59,26 @@ public class ChangeForce : MonoBehaviour {
         if ( throwTime != -1f && Time.time > (throwTime+3f))
         {
             isFly = false;
-            if ( FunnyGamePet.CoinNum >= 8 && FunnyGamePet.SeedNum == 0 )
+            if ( FunnyGamePet.CoinNum >= 8 && FunnyGamePet.SeedNum == 0 && !RestGame.isSuccess )
             {
                 Img_Success.gameObject.SetActive( true );
                 Img_Success.sprite = Success;
                 Root_Game.SetActive( false );
+                RestGame.isSuccess = true;
             }
             else if (FunnyGamePet.SeedNum == 0 && FunnyGamePet.CoinNum < 8 )
             {
                 Img_Success.gameObject.SetActive( true );
                 Img_Success.sprite = Fail;
                 Root_Game.SetActive( false );
+                RestGame.isSuccess = false;
+            }
+            else if ( FunnyGamePet.CoinNum >= 8 && bonusTime == 0f && RestGame.isSuccess )
+            {
+                Img_Success.gameObject.SetActive( true );
+                Img_Success.sprite = Success;
+                Root_Game.SetActive( false );
+                RestGame.isSuccess = false;
             }
 
             rigSeed.constraints = RigidbodyConstraints2D.FreezeAll;
@@ -80,11 +92,19 @@ public class ChangeForce : MonoBehaviour {
         if ( isFly )
             return;
 
+        if ( isBonusShow )
+            return;
+
         isFly = true;
         rigSeed.constraints = RigidbodyConstraints2D.None;
         throwTime = Time.time;
-        FunnyGamePet.SeedNum--;
-        FunnyGamePet.SeedNum = Mathf.Max( 0, FunnyGamePet.SeedNum );
+
+        if ( !RestGame.isSuccess )
+        {
+            FunnyGamePet.SeedNum--;
+            FunnyGamePet.SeedNum = Mathf.Max( 0, FunnyGamePet.SeedNum );
+        }
+
         Text_SeedNum.text = string.Format( "{0}/10", FunnyGamePet.SeedNum );
     }
 
