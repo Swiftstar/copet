@@ -19,6 +19,8 @@ public class StoreCtrl : MonoBehaviour {
     public GameObject Pnl_Check;
     public GameObject Pnl_NoCoin;
 
+    public GameInit gameInit;
+
     int nowOpenType = ( int )ItemType.None;
 
     public void Open()
@@ -59,11 +61,11 @@ public class StoreCtrl : MonoBehaviour {
                     Pnl_NoCoin.SetActive( true );
                 break;
             case ( int )ItemType.cup:
-                if ( coinNum < 100 )
+                if ( coinNum < 50 )
                     Pnl_NoCoin.SetActive( true );
                 break;
             case ( int )ItemType.wheel:
-                if ( coinNum < 200 )
+                if ( coinNum < 100 )
                     Pnl_NoCoin.SetActive( true );
                 break;
         }
@@ -96,13 +98,15 @@ public class StoreCtrl : MonoBehaviour {
                 break;
             case ( int )ItemType.cup:
                 PlayerPrefs.SetInt( GameInit.COINKEY, Mathf.Max( 0, coinNum - 100 ) );
+                PlayerPrefs.SetInt( GameInit.CUPKEY, 1 );
                 break;
             case ( int )ItemType.wheel:
                 PlayerPrefs.SetInt( GameInit.COINKEY, Mathf.Max( 0, coinNum - 200 ) );
+                PlayerPrefs.SetInt( GameInit.WHEELKEY, 1 );
                 break;
         }
 
         RefreshCoin();
-
+        gameInit.RefreshDecoration();
     }
 }

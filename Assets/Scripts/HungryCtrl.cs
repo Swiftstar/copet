@@ -8,8 +8,8 @@ public class HungryCtrl : MonoBehaviour {
     public Slider Slider_Hungry;
     public Image Img_Time;
 
-    const int maxTime = 1;
-    float nowTime = ( float )maxTime;
+    const int maxTime = 10;
+    float nowTime = maxTime;
 
 	// Use this for initialization
 	void Start () {

@@ -8,7 +8,7 @@ public class FeedCtrl : MonoBehaviour {
     public Text Text_Food2;
     public Text Text_Food3;
 
-    public Animator petAni;
+    public Animator[] petAni;
 
     public LvCtrl lvCtrl;
 
@@ -63,6 +63,8 @@ public class FeedCtrl : MonoBehaviour {
 
         PlayerPrefs.Save();
         lvCtrl.GetExp( getExp );
-        petAni.SetTrigger( "Eat" );
+
+        for ( int i = 0 ; i < petAni.Length ; i++ )
+            petAni[i].SetTrigger( "Eat" );
     }
 }

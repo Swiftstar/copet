@@ -83,7 +83,7 @@ public class TapMoveRat : MonoBehaviour
     void Update()
     {
 
-        if (!anim.GetCurrentAnimatorStateInfo(0).IsName("Eat"))
+        if (!anim.GetCurrentAnimatorStateInfo(0).IsTag("Eat"))
             transform.position = Vector3.MoveTowards( transform.position, target, speed * 3 * Time.deltaTime );
         if ( transform.position == target && isTap )
         {
