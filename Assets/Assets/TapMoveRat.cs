@@ -20,6 +20,11 @@ public class TapMoveRat : MonoBehaviour
         anim = Player.GetComponent<Animator>();
         target = transform.position;
         InvokeRepeating( "RanomWalk", 2f, 2f );
+
+        int sum = 0;
+        for ( int i = 1 ; i <= 25 ; i++ )
+            sum += i * 10;
+        Debug.Log( sum );
     }
 
     void RanomWalk()
@@ -33,7 +38,7 @@ public class TapMoveRat : MonoBehaviour
                   Random.Range( -100, 100 ),
                   0 );
             testView = Camera.main.WorldToScreenPoint( testTarge );
-        } while ( testView.x < 30f || testView.y < 15f || testView.x > 400f || testView.y > 950f );
+        } while ( testView.x < 30f || testView.y < 15f || testView.x > 650f || testView.y > 950f );
 
         target = testTarge;
         Debug.Log( testView );
