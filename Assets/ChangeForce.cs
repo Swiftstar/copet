@@ -65,6 +65,7 @@ public class ChangeForce : MonoBehaviour {
                 Img_Success.sprite = Success;
                 Root_Game.SetActive( false );
                 RestGame.isSuccess = true;
+                PlayerPrefs.SetInt( GameInit.COINKEY, PlayerPrefs.GetInt( GameInit.COINKEY ) + FunnyGamePet.CoinNum );
             }
             else if (FunnyGamePet.SeedNum == 0 && FunnyGamePet.CoinNum < 8 )
             {

@@ -21,10 +21,6 @@ public class TapMoveRat : MonoBehaviour
         target = transform.position;
         InvokeRepeating( "RanomWalk", 2f, 2f );
 
-        int sum = 0;
-        for ( int i = 1 ; i <= 25 ; i++ )
-            sum += i * 10;
-        Debug.Log( sum );
     }
 
     void RanomWalk()
@@ -72,9 +68,9 @@ public class TapMoveRat : MonoBehaviour
             InvokeRepeating( "RanomWalk", 2f, 2f );
     }
 
-    void Update()
+    public void MoveRatToInputPoint()
     {
-        if (Input.GetMouseButtonDown(0) && !isOver )
+        if ( !isOver )
         {
 
             target = Camera.main.ScreenToWorldPoint( Input.mousePosition );
@@ -82,8 +78,13 @@ public class TapMoveRat : MonoBehaviour
             isTap = true;
             CancelInvoke();
         }
+    }
 
-        transform.position = Vector3.MoveTowards( transform.position, target, speed * 3 * Time.deltaTime );
+    void Update()
+    {
+
+        if (!anim.GetCurrentAnimatorStateInfo(0).IsName("Eat"))
+            transform.position = Vector3.MoveTowards( transform.position, target, speed * 3 * Time.deltaTime );
         if ( transform.position == target && isTap )
         {
             InvokeRepeating( "RanomWalk", 2f, 2f );

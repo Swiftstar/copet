@@ -4,7 +4,6 @@ using System.Collections;
 
 public class FunnyGamePet : MonoBehaviour
 {
-
     RectTransform rt;
 
     public GameObject Root_Game;
@@ -59,6 +58,8 @@ public class FunnyGamePet : MonoBehaviour
         CoinNum++;
         Text_CoinNum.text = string.Format( "{0}/10", CoinNum );
         Invoke( "StartMove", 1f );
+        if ( RestGame.isSuccess )
+            PlayerPrefs.SetInt( GameInit.COINKEY, PlayerPrefs.GetInt( GameInit.COINKEY ) + 1 );
     }
 
     void StartMove()
@@ -69,6 +70,7 @@ public class FunnyGamePet : MonoBehaviour
             Img_Success.sprite = Success;
             Root_Game.SetActive( false );
             RestGame.isSuccess = true;
+            PlayerPrefs.SetInt( GameInit.COINKEY, PlayerPrefs.GetInt( GameInit.COINKEY ) + CoinNum );
         }
 
         ani.enabled = true;
