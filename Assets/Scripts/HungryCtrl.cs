@@ -17,6 +17,12 @@ public class HungryCtrl : MonoBehaviour {
         Text_Hungry.text = string.Format( "{0}/100", PlayerPrefs.GetInt( GameInit.HUNGRYKEY ) );
         Slider_Hungry.value = PlayerPrefs.GetInt( GameInit.HUNGRYKEY );
     }
+
+    public void RefreshHungry()
+    {
+        Text_Hungry.text = string.Format( "{0}/100", PlayerPrefs.GetInt( GameInit.HUNGRYKEY ) );
+        Slider_Hungry.value = PlayerPrefs.GetInt( GameInit.HUNGRYKEY );
+    }
 	
 	// Update is called once per frame
 	void Update () {

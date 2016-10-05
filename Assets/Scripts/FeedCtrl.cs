@@ -11,6 +11,7 @@ public class FeedCtrl : MonoBehaviour {
     public Animator[] petAni;
 
     public LvCtrl lvCtrl;
+    public HungryCtrl hungryCtrl;
 
     public void Open()
     {
@@ -63,6 +64,7 @@ public class FeedCtrl : MonoBehaviour {
 
         PlayerPrefs.Save();
         lvCtrl.GetExp( getExp );
+        hungryCtrl.RefreshHungry();
 
         for ( int i = 0 ; i < petAni.Length ; i++ )
             petAni[i].SetTrigger( "Eat" );
