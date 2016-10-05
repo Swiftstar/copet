@@ -8,6 +8,8 @@ public class GalleryCtrl : MonoBehaviour {
     public Text[] Text_Enable;
     public Toggle[] Tog_Rat;
 
+    public Image[] Img_Rat;
+
     const string ENABLESTR = "已解鎖";
     const string DISABLESTR = "未解鎖";
 
@@ -22,11 +24,13 @@ public class GalleryCtrl : MonoBehaviour {
             {
                 Text_Enable[i].text = ENABLESTR;
                 Tog_Rat[i].gameObject.SetActive( true );
+                Img_Rat[i].color = Color.white;
             }           
             else
             {
                 Text_Enable[i].text = DISABLESTR;
                 Tog_Rat[i].gameObject.SetActive( false );
+                Img_Rat[i].color = Color.black;
             }              
         }
 
