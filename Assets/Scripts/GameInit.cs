@@ -12,6 +12,8 @@ public class GameInit : MonoBehaviour {
     public const string CUPKEY = "CUP";
     public const string WHEELKEY = "WHEEL";
 
+    public const string WHEELTYPE = "WHEELTYPE";
+
     public const string COINKEY = "COIN";
 
     public const string HUNGRYKEY = "HUNGRY";
@@ -26,6 +28,8 @@ public class GameInit : MonoBehaviour {
 
     public GameObject Cup;
     public GameObject Wheel;
+
+    public Sprite[] WheelSprite;
 
     void Awake()
     {
@@ -43,6 +47,9 @@ public class GameInit : MonoBehaviour {
             PlayerPrefs.SetInt( CUPKEY, 0 );
         if ( !PlayerPrefs.HasKey( WHEELKEY ) )
             PlayerPrefs.SetInt( WHEELKEY, 0 );
+
+        if ( !PlayerPrefs.HasKey( WHEELTYPE ) )
+            PlayerPrefs.SetInt( WHEELTYPE, 0 );
 
         if ( !PlayerPrefs.HasKey( COINKEY ) )
             PlayerPrefs.SetInt( COINKEY, 0 );
@@ -71,6 +78,8 @@ public class GameInit : MonoBehaviour {
         PlayerPrefs.SetInt( FOOD3_NUM, 0 );
         PlayerPrefs.SetInt( CUPKEY, 0 );
         PlayerPrefs.SetInt( WHEELKEY, 0 );
+
+        PlayerPrefs.SetInt( WHEELTYPE, 0 );
 
         PlayerPrefs.SetInt( COINKEY, 0 );
 
@@ -116,6 +125,7 @@ public class GameInit : MonoBehaviour {
     {
         Cup.SetActive( PlayerPrefs.GetInt( CUPKEY ) == 1 ? true: false );
         Wheel.SetActive( PlayerPrefs.GetInt( WHEELKEY ) == 1 ? true : false );
+        Wheel.GetComponent<UnityEngine.UI.Image>().sprite = WheelSprite[PlayerPrefs.GetInt( WHEELTYPE )];
     }
 
 	// Update is called once per frame

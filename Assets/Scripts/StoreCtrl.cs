@@ -21,6 +21,7 @@ public class StoreCtrl : MonoBehaviour {
 
     public GameInit gameInit;
 
+    int nowWheelType = 0;
     int nowOpenType = ( int )ItemType.None;
 
     public void Open()
@@ -41,6 +42,21 @@ public class StoreCtrl : MonoBehaviour {
     public void RefreshCoin()
     {
         Text_Coin.text = PlayerPrefs.GetInt( GameInit.COINKEY ).ToString();
+    }
+
+    public void ClickWheel(int type)
+    {
+        switch (type )
+        {
+            case 0:
+                break;
+            case 1:
+                break;
+            case 2:
+                break;
+        }
+
+        nowWheelType = type;
     }
 
     public void ClickItem(int type)
@@ -97,14 +113,16 @@ public class StoreCtrl : MonoBehaviour {
                   PlayerPrefs.GetInt( GameInit.FOOD3_NUM ) + 1 );
                 break;
             case ( int )ItemType.cup:
-                PlayerPrefs.SetInt( GameInit.COINKEY, Mathf.Max( 0, coinNum - 100 ) );
+                PlayerPrefs.SetInt( GameInit.COINKEY, Mathf.Max( 0, coinNum - 50 ) );
                 PlayerPrefs.SetInt( GameInit.CUPKEY, 1 );
                 break;
             case ( int )ItemType.wheel:
-                PlayerPrefs.SetInt( GameInit.COINKEY, Mathf.Max( 0, coinNum - 200 ) );
+                PlayerPrefs.SetInt( GameInit.COINKEY, Mathf.Max( 0, coinNum - 100 ) );
                 PlayerPrefs.SetInt( GameInit.WHEELKEY, 1 );
                 break;
         }
+
+        PlayerPrefs.SetInt( GameInit.WHEELTYPE, nowWheelType );
 
         RefreshCoin();
         gameInit.RefreshDecoration();
