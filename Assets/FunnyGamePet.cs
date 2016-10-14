@@ -50,7 +50,8 @@ public class FunnyGamePet : MonoBehaviour
     public void OnCollisionEnter2D( Collision2D collision )
     {
         collision.gameObject.name.Equals( "Img_Seed" );
-        RestPos();
+        Img_Seed.gameObject.SetActive(false);
+        //RestPos();
         ani.enabled = false;
         GetComponent<Image>().sprite = CatchSprite;
         rt.sizeDelta = RatCatchSize;
@@ -64,6 +65,9 @@ public class FunnyGamePet : MonoBehaviour
 
     void StartMove()
     {
+        RestPos();
+        Img_Seed.gameObject.SetActive(true);
+        ChangeForce.ResetGame();
         if ( CoinNum >= 8 && SeedNum == 0 && !RestGame.isSuccess )
         {
             Img_Success.gameObject.SetActive( true );

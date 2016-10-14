@@ -56,7 +56,7 @@ public class ChangeForce : MonoBehaviour {
         else if ( slider.value == slider.minValue )
             dir = Direction.Right;
 
-        if ( throwTime != -1f && Time.time > (throwTime+3f))
+        if ( throwTime != -1f && Time.time > (throwTime+2f))
         {
             isFly = false;
             if ( FunnyGamePet.CoinNum >= 8 && FunnyGamePet.SeedNum == 0 && !RestGame.isSuccess )
