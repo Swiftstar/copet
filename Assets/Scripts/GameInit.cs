@@ -25,6 +25,8 @@ public class GameInit : MonoBehaviour {
     public const string RAT4 = "RAT4";
     public const string RAT5 = "RAT5";
 
+	public const string AudioTog = "AudioTogKey";
+
     public GameObject[] Rats;
 
     public GameObject Cup;
@@ -73,6 +75,9 @@ public class GameInit : MonoBehaviour {
             PlayerPrefs.SetInt( RAT4, 0 );
         if ( !PlayerPrefs.HasKey( RAT5 ) )
             PlayerPrefs.SetInt( RAT5, 0 );
+
+		if ( !PlayerPrefs.HasKey( AudioTog ) )
+			PlayerPrefs.SetInt( AudioTog, 1 );
     }
 
     public void GameReset()
@@ -97,6 +102,8 @@ public class GameInit : MonoBehaviour {
         PlayerPrefs.SetInt( RAT3, 0 );
         PlayerPrefs.SetInt( RAT4, 0 );
         PlayerPrefs.SetInt( RAT5, 0 );
+	
+		PlayerPrefs.SetInt( AudioTog, 1 );
 
         UnityEngine.SceneManagement.SceneManager.LoadScene( "intro" );
     }

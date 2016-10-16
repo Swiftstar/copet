@@ -29,6 +29,8 @@ public class FunnyGamePet : MonoBehaviour
     public Sprite Success;
     public Sprite Fail;
 
+	public AudioGameCtrl audioGame;
+
     // Use this for initialization
     void Start()
     {
@@ -49,6 +51,7 @@ public class FunnyGamePet : MonoBehaviour
 
     public void OnCollisionEnter2D( Collision2D collision )
     {
+		audioGame.ASHit.Play ();
         collision.gameObject.name.Equals( "Img_Seed" );
         Img_Seed.gameObject.SetActive(false);
         //RestPos();
@@ -75,6 +78,7 @@ public class FunnyGamePet : MonoBehaviour
             Root_Game.SetActive( false );
             RestGame.isSuccess = true;
             PlayerPrefs.SetInt( GameInit.COINKEY, PlayerPrefs.GetInt( GameInit.COINKEY ) + CoinNum );
+			audioGame.ASVic.Play ();
         }
 
         ani.enabled = true;

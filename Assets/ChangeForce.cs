@@ -31,6 +31,8 @@ public class ChangeForce : MonoBehaviour {
 
     public static float bonusTime = 10f;
 
+	public AudioGameCtrl audioGame;
+
 	// Use this for initialization
 	void Start () {
 	
@@ -66,6 +68,7 @@ public class ChangeForce : MonoBehaviour {
                 Root_Game.SetActive( false );
                 RestGame.isSuccess = true;
                 PlayerPrefs.SetInt( GameInit.COINKEY, PlayerPrefs.GetInt( GameInit.COINKEY ) + FunnyGamePet.CoinNum );
+				audioGame.ASVic.Play ();
             }
             else if (FunnyGamePet.SeedNum == 0 && FunnyGamePet.CoinNum < 8 )
             {
@@ -73,6 +76,7 @@ public class ChangeForce : MonoBehaviour {
                 Img_Success.sprite = Fail;
                 Root_Game.SetActive( false );
                 RestGame.isSuccess = false;
+				audioGame.ASFail.Play ();
             }
             else if ( FunnyGamePet.CoinNum >= 8 && bonusTime == 0f && RestGame.isSuccess )
             {
@@ -80,6 +84,7 @@ public class ChangeForce : MonoBehaviour {
                 Img_Success.sprite = Success;
                 Root_Game.SetActive( false );
                 RestGame.isSuccess = false;
+				audioGame.ASVic.Play ();
             }
 
             rigSeed.constraints = RigidbodyConstraints2D.FreezeAll;
