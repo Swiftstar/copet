@@ -12,6 +12,7 @@ public class FeedCtrl : MonoBehaviour {
 
     public LvCtrl lvCtrl;
     public HungryCtrl hungryCtrl;
+	public AudioCtrl audioCtrl;
 
     public void Open()
     {
@@ -61,7 +62,7 @@ public class FeedCtrl : MonoBehaviour {
                 getExp = 20;
                 break;
         }
-
+		audioCtrl.Eat.Play ();
         PlayerPrefs.Save();
         lvCtrl.GetExp( getExp );
         hungryCtrl.RefreshHungry();
