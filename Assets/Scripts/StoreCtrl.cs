@@ -11,7 +11,8 @@ public class StoreCtrl : MonoBehaviour {
         Food2 = 2,
         Food3 = 3,
         cup = 4,
-        wheel = 5
+        wheel = 5,
+		Background =6
     }
 
     public Text Text_Coin;
@@ -22,6 +23,7 @@ public class StoreCtrl : MonoBehaviour {
     public GameInit gameInit;
 
     int nowWheelType = 0;
+	int nowBackgroundType = 0;
     int nowOpenType = ( int )ItemType.None;
 
     public void Open()
@@ -59,6 +61,11 @@ public class StoreCtrl : MonoBehaviour {
         nowWheelType = type;
     }
 
+	public void ClickBackground(int type)
+	{
+		nowBackgroundType = type;
+	}
+
     public void ClickItem(int type)
     {
         int coinNum = PlayerPrefs.GetInt( GameInit.COINKEY );
@@ -84,6 +91,10 @@ public class StoreCtrl : MonoBehaviour {
                 if ( coinNum < 100 )
                     Pnl_NoCoin.SetActive( true );
                 break;
+			case (int ) ItemType.Background:
+				if (coinNum < 500)
+					Pnl_NoCoin.SetActive (true);
+				break;
         }
 
         if ( Pnl_NoCoin.gameObject.activeSelf )
@@ -120,9 +131,13 @@ public class StoreCtrl : MonoBehaviour {
                 PlayerPrefs.SetInt( GameInit.COINKEY, Mathf.Max( 0, coinNum - 100 ) );
                 PlayerPrefs.SetInt( GameInit.WHEELKEY, 1 );
                 break;
+			case ( int )ItemType.Background:
+				PlayerPrefs.SetInt( GameInit.COINKEY, Mathf.Max( 0, coinNum - 500 ) );
+				break;
         }
 
         PlayerPrefs.SetInt( GameInit.WHEELTYPE, nowWheelType );
+		PlayerPrefs.SetInt (GameInit.BACKGROUNDTYPE, nowBackgroundType);
 
         RefreshCoin();
         gameInit.RefreshDecoration();

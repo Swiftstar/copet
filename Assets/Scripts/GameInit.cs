@@ -13,6 +13,7 @@ public class GameInit : MonoBehaviour {
     public const string WHEELKEY = "WHEEL";
 
     public const string WHEELTYPE = "WHEELTYPE";
+	public const string BACKGROUNDTYPE = "BACKTYPE";
 
     public const string COINKEY = "COIN";
 
@@ -30,6 +31,9 @@ public class GameInit : MonoBehaviour {
     public GameObject Wheel;
 
     public Sprite[] WheelSprite;
+	public Sprite[] BackSprite;
+
+	public UnityEngine.UI.Image ImgBack;
 
     void Awake()
     {
@@ -50,6 +54,8 @@ public class GameInit : MonoBehaviour {
 
         if ( !PlayerPrefs.HasKey( WHEELTYPE ) )
             PlayerPrefs.SetInt( WHEELTYPE, 0 );
+		if ( !PlayerPrefs.HasKey( BACKGROUNDTYPE ) )
+			PlayerPrefs.SetInt( BACKGROUNDTYPE, 0 );
 
         if ( !PlayerPrefs.HasKey( COINKEY ) )
             PlayerPrefs.SetInt( COINKEY, 0 );
@@ -80,6 +86,7 @@ public class GameInit : MonoBehaviour {
         PlayerPrefs.SetInt( WHEELKEY, 0 );
 
         PlayerPrefs.SetInt( WHEELTYPE, 0 );
+		PlayerPrefs.SetInt( BACKGROUNDTYPE, 0 );
 
         PlayerPrefs.SetInt( COINKEY, 0 );
 
@@ -126,6 +133,7 @@ public class GameInit : MonoBehaviour {
         Cup.SetActive( PlayerPrefs.GetInt( CUPKEY ) == 1 ? true: false );
         Wheel.SetActive( PlayerPrefs.GetInt( WHEELKEY ) == 1 ? true : false );
         Wheel.GetComponent<UnityEngine.UI.Image>().sprite = WheelSprite[PlayerPrefs.GetInt( WHEELTYPE )];
+		ImgBack.sprite = BackSprite[PlayerPrefs.GetInt( BACKGROUNDTYPE )];
     }
 
 	// Update is called once per frame
