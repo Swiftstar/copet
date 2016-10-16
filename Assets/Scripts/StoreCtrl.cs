@@ -24,6 +24,7 @@ public class StoreCtrl : MonoBehaviour {
 
     int nowWheelType = 0;
 	int nowBackgroundType = 0;
+	int nowDecoType = 0;
     int nowOpenType = ( int )ItemType.None;
 
     public void Open()
@@ -60,6 +61,11 @@ public class StoreCtrl : MonoBehaviour {
 
         nowWheelType = type;
     }
+
+	public void ClickDeco(int type)
+	{
+		nowDecoType = type;
+	}
 
 	public void ClickBackground(int type)
 	{
@@ -137,6 +143,7 @@ public class StoreCtrl : MonoBehaviour {
         }
 
         PlayerPrefs.SetInt( GameInit.WHEELTYPE, nowWheelType );
+		PlayerPrefs.SetInt (GameInit.DECOTYPE, nowDecoType);
 		PlayerPrefs.SetInt (GameInit.BACKGROUNDTYPE, nowBackgroundType);
 
         RefreshCoin();

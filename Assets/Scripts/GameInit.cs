@@ -14,6 +14,7 @@ public class GameInit : MonoBehaviour {
 
     public const string WHEELTYPE = "WHEELTYPE";
 	public const string BACKGROUNDTYPE = "BACKTYPE";
+	public const string DECOTYPE = "DECOTYPE";
 
     public const string COINKEY = "COIN";
 
@@ -34,6 +35,7 @@ public class GameInit : MonoBehaviour {
 
     public Sprite[] WheelSprite;
 	public Sprite[] BackSprite;
+	public Sprite[] CupSprite;
 
 	public UnityEngine.UI.Image ImgBack;
 
@@ -58,6 +60,8 @@ public class GameInit : MonoBehaviour {
             PlayerPrefs.SetInt( WHEELTYPE, 0 );
 		if ( !PlayerPrefs.HasKey( BACKGROUNDTYPE ) )
 			PlayerPrefs.SetInt( BACKGROUNDTYPE, 0 );
+		if ( !PlayerPrefs.HasKey( DECOTYPE ) )
+			PlayerPrefs.SetInt( DECOTYPE, 0 );
 
         if ( !PlayerPrefs.HasKey( COINKEY ) )
             PlayerPrefs.SetInt( COINKEY, 0 );
@@ -92,6 +96,7 @@ public class GameInit : MonoBehaviour {
 
         PlayerPrefs.SetInt( WHEELTYPE, 0 );
 		PlayerPrefs.SetInt( BACKGROUNDTYPE, 0 );
+		PlayerPrefs.SetInt( DECOTYPE, 0 );
 
         PlayerPrefs.SetInt( COINKEY, 0 );
 
@@ -138,6 +143,7 @@ public class GameInit : MonoBehaviour {
     public void RefreshDecoration()
     {
         Cup.SetActive( PlayerPrefs.GetInt( CUPKEY ) == 1 ? true: false );
+		Cup.GetComponent<UnityEngine.UI.Image>().sprite = CupSprite[PlayerPrefs.GetInt( DECOTYPE )];
         Wheel.SetActive( PlayerPrefs.GetInt( WHEELKEY ) == 1 ? true : false );
         Wheel.GetComponent<UnityEngine.UI.Image>().sprite = WheelSprite[PlayerPrefs.GetInt( WHEELTYPE )];
 		ImgBack.sprite = BackSprite[PlayerPrefs.GetInt( BACKGROUNDTYPE )];
